@@ -4,6 +4,8 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/BroCode/BroCode.iml" filepath="$PROJECT_DIR$/BroCode/BroCode.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Learning-Java-and-Spring.iml" filepath="$PROJECT_DIR$/.idea/Learning-Java-and-Spring.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ThreadStates/ThreadStates.iml" filepath="$PROJECT_DIR$/ThreadStates/ThreadStates.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Threads/Threads.iml" filepath="$PROJECT_DIR$/Threads/Threads.iml" />
     </modules>
   </component>
 </project>
